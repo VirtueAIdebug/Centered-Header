@@ -1,0 +1,90 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+body {
+    background-color: #f0f0f0; 
+    background-image: url('Logo4.jpg');
+}
+
+.centered-header {
+   
+    background-image:#f0f0f0;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+
+    margin: 20px auto; 
+    width: 95%; 
+    border-radius: 12px;
+    
+    padding: 15px 0;
+    overflow: hidden;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+.WholeWrapper {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 30px;
+}
+
+.nav-side:hover{
+    color: rgb(17, 17, 17);
+}
+.nav-side {
+    flex: 1;
+    display: flex;
+    align-items: center;
+}
+
+.nav-side:last-child {
+    justify-content: flex-end; 
+}
+
+.nav-side ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.nav-side ul li a {
+    text-decoration: none;
+    color: #ffffff; 
+    font-weight: bold;
+    text-transform: uppercase;
+    font-size: 14px;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.8); 
+}
+
+
+.wholeLogo img {
+    height: 80px; 
+    width: auto;
+    display: block;
+}
+
+
+.loginBtn {
+    margin-left: 30px;
+    background-color: #ffffff;
+    color: #333;
+    border: none;
+    padding: 10px 20px;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.loginBtn:hover {
+    background-color: #e63946;
+    color: white;
+}
